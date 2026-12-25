@@ -1,0 +1,15 @@
+{
+  "name": "chy-bude-efir-station",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=26"
+  },
+  "scripts": {
+    "build": "node scripts/station-app.ts"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}
